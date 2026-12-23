@@ -1,0 +1,19 @@
+{# Website-Beispiele mit Kundenstimme; Zitate sind wörtliche Sätze aus app.testimonials.*_quote #}
+<div class="sites">
+    {% for c in [
+        {n: 1, img: 'ibb-betreuungsbuero', url: 'ibb-betreuungsbuero.de', name: 'Iris Köster-Büscher', quote: 'Wünsche meinerseits wurden umgehend und zufriedenstellend umgesetzt. Auch anschließend war er immer kurzfristig erreichbar.'},
+        {n: 2, img: 'therapie-stermann', url: 'therapie-stermann.de', name: 'Thomas Stermann', quote: 'Du hast meine Vorstellungen super umgesetzt und immer auf Augenhöhe mit mir kommuniziert.'},
+        {n: 3, img: 'elb-solution', url: 'elb-solution.de', name: 'Thorsten Meier', quote: 'Die Webseite ist modern, übersichtlich und funktioniert auf allen Geräten einwandfrei.'},
+    ] %}
+        {% set key = 'app.page.webdesign.case' ~ c.n %}
+        <article class="site">
+            <img src="{{ asset('build/images/websites/' ~ c.img ~ '.jpg') }}" alt="{{ (key ~ '_alt')|trans }}" width="960" height="600" loading="lazy">
+            <div class="site__body">
+                <h3>{{ (key ~ '_title')|trans }}</h3>
+                <p class="site__place">{{ (key ~ '_place')|trans }}</p>
+                <blockquote lang="de">„{{ c.quote }}“</blockquote>
+                <p class="site__foot">{{ c.name }} · <a href="https://{{ c.url }}" target="_blank" rel="noopener" aria-label="{{ 'app.page.webdesign.visit'|trans }}: {{ c.url }}">{{ c.url }}</a></p>
+            </div>
+        </article>
+    {% endfor %}
+</div>

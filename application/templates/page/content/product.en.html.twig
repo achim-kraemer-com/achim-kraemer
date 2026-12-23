@@ -1,0 +1,35 @@
+<div class="page-content">
+    <h2>What I build for you</h2>
+    <p>A few typical projects. Yours is not on the list? Ask me anyway.</p>
+    <ul>
+        <li><strong>Web applications and portals</strong>: customer areas, bookings, administration and SaaS products with login and roles.</li>
+        <li><strong>Apps</strong>: applications for phone and tablet, as a web app or for the app store.</li>
+        <li><strong>Internal tools</strong>: order, appointment and customer management instead of spreadsheets and paper.</li>
+        <li><strong>Interfaces and automation</strong>: connecting systems and taking over recurring tasks, see <a href="{{ path('app_service_api') }}">API development</a>.</li>
+        <li><strong>AI solutions</strong>: assistants with company knowledge, data extraction from documents and agents, see <a href="{{ path('app_service_ai') }}">AI integration</a>.</li>
+        <li><strong>Existing software</strong>: taking over, modernising and developing further, see <a href="{{ path('app_service_maintenance') }}">takeover and maintenance</a>.</li>
+    </ul>
+
+    <h2>{{ 'app.dev.stack_title'|trans }}</h2>
+    <p>{{ 'app.dev.stack_text1'|trans }}</p>
+    <p>{{ 'app.dev.stack_text2'|trans }}</p>
+
+    <h2>{{ 'app.dev.quality_title'|trans }}</h2>
+    <ul>
+        {% for n in 1..8 %}
+            <li><strong>{{ ('app.dev.qa' ~ n ~ '_title')|trans }}</strong>: {{ ('app.dev.qa' ~ n ~ '_text')|trans }}</li>
+        {% endfor %}
+    </ul>
+
+    <h2>How I work</h2>
+    <ol>
+        <li><strong>Understand</strong>: which problem should be solved, for whom, and how will we know it works?</li>
+        <li><strong>Narrow down</strong>: we decide what the first version has to do and what can wait.</li>
+        <li><strong>Build</strong>: I develop in short stages. You see results early on a test environment.</li>
+        <li><strong>Launch</strong>: the software goes online, with backups and a clear way back.</li>
+        <li><strong>Improve</strong>: feedback from everyday use goes into the next steps.</li>
+    </ol>
+
+    <h2>Examples</h2>
+    <p>Mirwena brings the medical history form of therapy practices to the phone, with encrypted health data and around 870 automated tests: <a href="{{ path('app_reference_mirwena') }}">Mirwena case study</a>. For my own billing I built a <a href="{{ path('app_reference_freelancer') }}">freelancer CRM</a>. Both run on Symfony, my longest-standing <a href="{{ path('app_service_symfony') }}">area of expertise</a>.</p>
+</div>

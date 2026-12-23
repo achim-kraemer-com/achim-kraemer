@@ -10,6 +10,12 @@ use Symfony\Component\Routing\Attribute\Route;
 
 class PageController extends AbstractController
 {
+    #[Route('/services/product-engineering', name: 'app_service_product')]
+    public function serviceProduct(): Response
+    {
+        return $this->detail('service', 'product', ['Web', 'Apps', 'APIs', 'KI', 'TypeScript', 'Python', 'PHP', 'SQL', 'Docker']);
+    }
+
     #[Route('/services/symfony-development', name: 'app_service_symfony')]
     public function serviceSymfony(): Response
     {
@@ -38,6 +44,12 @@ class PageController extends AbstractController
     public function servicePackages(): Response
     {
         return $this->detail('service', 'packages', ['Webhosting', 'SSL/TLS', 'E-Mail', 'SEO', 'KI-Suche'], contentFirst: true);
+    }
+
+    #[Route('/services/webdesign-ibbenbueren', name: 'app_service_webdesign')]
+    public function serviceWebdesign(): Response
+    {
+        return $this->detail('service', 'webdesign', ['Webdesign', 'Domain', 'E-Mail', 'SEO', 'Ibbenbüren'], contentFirst: true);
     }
 
     #[Route('/services/symfony-upgrade', name: 'app_service_upgrade')]

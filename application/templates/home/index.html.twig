@@ -124,12 +124,12 @@
 
                 <div class="offer-grid">
                     {% set dev_links = {
-                        1: [['app_service_symfony', 'app.dev.more']],
-                        2: [['app_service_symfony', 'app.dev.more']],
+                        1: [['app_service_product', 'app.dev.more']],
+                        2: [['app_service_product', 'app.dev.more']],
                         3: [['app_service_api', 'app.dev.more']],
                         4: [['app_service_ai', 'app.dev.more']],
                         5: [['app_service_upgrade', 'app.dev.upgrade'], ['app_service_maintenance', 'app.dev.maintenance']],
-                        6: [],
+                        6: [['app_service_product', 'app.dev.more']],
                     } %}
                     {% for n in [6, 1, 2, 3, 4, 5] %}
                         {% set links = dev_links[n] %}
@@ -154,11 +154,11 @@
                     <dl class="stack__tools">
                         <div>
                             <dt>{{ 'app.dev.tools_label'|trans }}</dt>
-                            <dd>PHP 8 · Symfony 2–8 · Doctrine · MySQL / MariaDB · PostgreSQL · REST · GraphQL · Docker · CI/CD · OpenAI API</dd>
+                            <dd>TypeScript · Python · PHP · JavaScript · Node.js · React · Vue · Symfony · {{ 'app.dev.stack_more'|trans }}</dd>
                         </div>
                         <div>
                             <dt>{{ 'app.dev.stack_label'|trans }}</dt>
-                            <dd>TypeScript · Node.js · React · Vue · Python · {{ 'app.dev.stack_more'|trans }}</dd>
+                            <dd>MySQL / MariaDB · PostgreSQL · REST · GraphQL · Docker · CI/CD · OpenAI API</dd>
                         </div>
                     </dl>
                 </div>
@@ -181,6 +181,7 @@
                 <div class="section__aside">
                     <p class="aside__label">{{ 'app.dev.read_label'|trans }}</p>
                     <p class="aside__links">
+                        <a href="{{ path('app_service_symfony') }}" class="arrow-link">{{ 'app.dev.symfony_link'|trans }}</a>
                         <a href="{{ path('app_guide_agency') }}" class="arrow-link">{{ 'app.services.link_agency'|trans }}</a>
                         <a href="{{ path('app_region_muensterland') }}" class="arrow-link">{{ 'app.services.link_region'|trans }}</a>
                     </p>
@@ -261,6 +262,7 @@
                 <div class="web-foot">
                     <p class="web-foot__move">{{ 'app.web.move'|trans }}</p>
                     <p class="web-foot__links">
+                        <a href="{{ path('app_service_webdesign') }}" class="arrow-link arrow-link--web">{{ 'app.web.link_webdesign'|trans }}</a>
                         <a href="{{ path('app_service_packages') }}" class="arrow-link arrow-link--web">{{ 'app.web.link_packages'|trans }}</a>
                         <a href="{{ path('app_service_hosting') }}" class="arrow-link arrow-link--web">{{ 'app.web.link_hosting'|trans }}</a>
                     </p>

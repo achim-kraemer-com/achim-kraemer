@@ -1,0 +1,13 @@
+{# Preise aus denselben Übersetzungen wie auf der Startseite #}
+<div class="table-wrap">
+    <table>
+        <tbody>
+            {% for n in 1..6 %}
+                <tr>
+                    <td><strong>{{ ('app.web.p' ~ n ~ '_title')|trans }}</strong><br>{{ ('app.web.p' ~ n ~ '_text')|trans }}</td>
+                    <td class="whitespace-nowrap">{{ ('app.web.p' ~ n ~ '_price')|trans }}</td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>

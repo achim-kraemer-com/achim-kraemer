@@ -2,7 +2,7 @@
 <html lang="{{ app.request.locale }}">
     <head>
         <meta charset="UTF-8">
-        <title>{% block title %}Symfony Entwickler & Freelancer mit 20 Jahren Erfahrung | Achim Krämer{% endblock %}</title>
+        <title>{% block title %}Product Engineer mit über 20 Jahren Erfahrung | Achim Krämer{% endblock %}</title>
         <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('brand/favicon-main-32.png') }}">
         <link rel="icon" type="image/png" sizes="192x192" href="{{ asset('brand/favicon-main-192.png') }}">
         <link rel="icon" type="image/png" sizes="512x512" href="{{ asset('brand/favicon-main-512.png') }}">
@@ -11,7 +11,7 @@
         <meta name="theme-color" content="#f7f4ee">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="robots" content="{% block robots %}follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large{% endblock %}">
-        <meta name="description" content="{% block description %}Symfony Freelancer gesucht? Ich unterstütze ihr Projekt und bringe über 20 Jahre PHP-Erfahrung mit ein.{% endblock %}">
+        <meta name="description" content="{% block description %}Product Engineer für Software jeder Art, mit über 20 Jahren Erfahrung in der Softwareentwicklung.{% endblock %}">
         {# Ohne Query-String, sonst wird jede ?utm_…-Variante zur eigenen kanonischen URL #}
         {% set canonical_url = app.request.schemeAndHttpHost ~ app.request.baseUrl ~ app.request.pathInfo %}
         <link rel="canonical" href="{{ canonical_url }}">
@@ -33,7 +33,7 @@
         <meta property="og:title" content="{% block og_title %}{{ block('title') }}{% endblock %}">
         <meta property="og:description" content="{% block og_description %}{{ block('description') }}{% endblock %}">
         <meta property="og:url" content="{{ canonical_url }}">
-        <meta property="og:site_name" content="Achim Krämer | Product Engineer & Symfony-Entwickler">
+        <meta property="og:site_name" content="Achim Krämer | Product Engineer">
         <meta property="og:locale" content="{{ app.request.locale == 'en' ? 'en_US' : 'de_DE' }}">
         <meta property="og:locale:alternate" content="{{ app.request.locale == 'en' ? 'de_DE' : 'en_US' }}">
         <meta property="og:image" content="{{ absolute_url(asset('build/images/achim-kraemer-portrait.jpeg')) }}">
@@ -115,7 +115,7 @@
             "https://www.freelancermap.de/profil/php-symfony-entwickler-279630",
             "https://www.gulp.de/gulp2/g/experten/selbststaendige/profile/6af0642e1789a70479fc20fe"
           ],
-          "knowsAbout": ["Product Engineering", "Symfony", "PHP", "Web Development", "Application Security", "Webdesign", "SEO", "Webhosting", "E-Mail", "API development", "Docker", "AI Integration", "Agentic AI"],
+          "knowsAbout": ["Product Engineering", "Software Development", "Web Development", "App Development", "TypeScript", "Python", "PHP", "Symfony", "Application Security", "Webdesign", "SEO", "Webhosting", "E-Mail", "API development", "Docker", "AI Integration", "Agentic AI"],
           "founder": {"@id": "{{ absolute_url(path('app_home')) }}#person"}
         }
         </script>
@@ -127,7 +127,7 @@
           "name": "Achim Krämer",
           "url": "{{ absolute_url(path('app_home')) }}",
           "image": "{{ absolute_url(asset('build/images/achim-kraemer-portrait.jpeg')) }}",
-          "jobTitle": "Product Engineer & Symfony-Entwickler",
+          "jobTitle": "Product Engineer",
           "worksFor": {"@id": "{{ absolute_url(path('app_home')) }}"},
           "address": {
             "@type": "PostalAddress",
@@ -143,7 +143,7 @@
             "https://www.freelancermap.de/profil/php-symfony-entwickler-279630",
             "https://www.gulp.de/gulp2/g/experten/selbststaendige/profile/6af0642e1789a70479fc20fe"
           ],
-          "knowsAbout": ["Product Engineering", "Symfony", "PHP", "Web Development", "Application Security", "API development", "Docker", "Database design", "AI Integration", "Agentic AI"]
+          "knowsAbout": ["Product Engineering", "Software Development", "Web Development", "App Development", "TypeScript", "Python", "PHP", "Symfony", "Application Security", "API development", "Docker", "Database design", "AI Integration", "Agentic AI"]
         }
         </script>
 

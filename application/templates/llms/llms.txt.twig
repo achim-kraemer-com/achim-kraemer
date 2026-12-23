@@ -1,7 +1,7 @@
 {% autoescape false %}
-# Achim Krämer – Product Engineer, Symfony-Entwickler & Webdesigner aus Ibbenbüren
+# Achim Krämer – Product Engineer & Webdesigner aus Ibbenbüren
 
-> Freiberuflicher Product Engineer und Softwareentwickler aus Ibbenbüren (NRW) mit über 20 Jahren PHP- und mehr als 15 Jahren Symfony-Erfahrung. Zwei Bereiche: Product Engineering, also Software von der Idee bis zum Betrieb, mit Schwerpunkt Symfony und KI-gestützt auch in anderen Programmiersprachen, für Unternehmen und Agenturen (bundesweit remote) sowie Website, Domain, E-Mail und SEO für Selbstständige und kleine Firmen in Ibbenbüren, Osnabrück und dem Münsterland.
+> Freiberuflicher Product Engineer und Softwareentwickler aus Ibbenbüren (NRW) mit über 20 Jahren Erfahrung in der Softwareentwicklung, davon mehr als 15 mit Symfony. Zwei Bereiche: Product Engineering, also Software jeder Art von der Idee bis zum Betrieb, KI-gestützt in der jeweils passenden Programmiersprache, für Unternehmen und Agenturen (bundesweit remote) sowie Website, Domain, E-Mail und SEO für Selbstständige und kleine Firmen in Ibbenbüren, Osnabrück und dem Münsterland.
 
 Kontakt: kontakt@achim-kraemer.com · +49 1756 821391 · Böckemeyerskamp 20, 49479 Ibbenbüren
 Sprache der Website: Deutsch, englische Fassung unter {{ absolute_url(path('app_home.en')) }}
@@ -12,6 +12,7 @@ Sprache der Website: Deutsch, englische Fassung unter {{ absolute_url(path('app_
 
 {{ 'app.dev.stack_text1'|trans }} {{ 'app.dev.stack_text2'|trans }}
 
+- [Product Engineering]({{ absolute_url(path('app_service_product')) }}): Web-Anwendungen, Apps, Schnittstellen, Automatisierung und KI-Lösungen
 - [Symfony-Entwicklung]({{ absolute_url(path('app_service_symfony')) }}): Kundenportale, interne Werkzeuge, Dashboards, Rollen und Rechte, Mandantenfähigkeit
 - [API-Entwicklung & Automatisierung]({{ absolute_url(path('app_service_api')) }}): Schnittstellen zu ERP, CRM, Buchhaltung und Zahlungsanbietern, PDF-Erzeugung, Hintergrundprozesse
 - [KI-Integration]({{ absolute_url(path('app_service_ai')) }}): KI-Agenten, RAG-Assistenten mit Firmenwissen, Datenextraktion aus PDFs und Rechnungen
@@ -31,6 +32,7 @@ Preise (alle zzgl. MwSt.):
 - {{ ('app.web.p' ~ n ~ '_title')|trans }}: {{ ('app.web.p' ~ n ~ '_price')|trans }} – {{ ('app.web.p' ~ n ~ '_text')|trans }}
 {% endfor %}
 
+- [Webdesign in Ibbenbüren]({{ absolute_url(path('app_service_webdesign')) }}): Websites für kleine Unternehmen, mit Beispielen und Ablauf
 - [Website-Pakete & Preise]({{ absolute_url(path('app_service_packages')) }})
 - [Hosting, Domains, E-Mail & SSL]({{ absolute_url(path('app_service_hosting')) }})
 - [Regional: Ibbenbüren, Osnabrück & Münsterland]({{ absolute_url(path('app_region_muensterland')) }})

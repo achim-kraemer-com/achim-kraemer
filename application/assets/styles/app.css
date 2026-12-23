@@ -341,6 +341,14 @@ textarea.contact-input-field { min-height: 9rem; resize: vertical; }
     .page-content .case p:last-child, .page-content .case ul:last-child { @apply mb-0; }
     .page-content .related { @apply mt-14 p-6 md:p-8; background: var(--paper-2); border-radius: var(--radius); }
     .page-content .related h2 { @apply mt-0; }
+    .page-content .sites { @apply grid gap-6; }
+    .page-content .site { @apply overflow-hidden md:grid md:grid-cols-2; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+    .page-content .site img { @apply w-full h-auto md:h-full object-cover object-top; aspect-ratio: 16 / 10; border-bottom: 1px solid var(--line); }
+    .page-content .site__body { @apply p-6; }
+    .page-content .site h3 { @apply mt-0 mb-1; }
+    .page-content .site__place, .page-content .site__foot { @apply text-[0.9rem]; color: var(--ink-3); }
+    .page-content .site__foot { @apply mb-0; }
+    .page-content .site blockquote { @apply mb-4; font-family: var(--font-display); font-size: 1.1rem; line-height: 1.45; color: var(--ink); }
 }
 
 @media (prefers-reduced-motion: reduce) {

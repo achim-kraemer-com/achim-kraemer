@@ -60,7 +60,7 @@
 
 {% block body %}
     {# Wohin "Zurück" führt, wenn es keinen Verlauf gibt (z. B. direkt aus Google) #}
-    {% set area = type == 'reference' ? 'references' : (id in ['hosting', 'packages'] ? 'websites' : 'entwicklung') %}
+    {% set area = type == 'reference' ? 'references' : (id in ['hosting', 'packages', 'webdesign'] ? 'websites' : 'entwicklung') %}
     {% set back = {
         href: path('app_home') ~ '#' ~ area,
         label: (area == 'references' ? 'app.back.to_references' : (area == 'websites' ? 'app.back.to_web' : 'app.back.to_dev'))|trans,

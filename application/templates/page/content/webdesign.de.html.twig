@@ -1,0 +1,29 @@
+<div class="page-content mb-12">
+    <h2>Websites, die ich erstellt habe</h2>
+    <p>Drei Beispiele, zwei davon aus der direkten Nachbarschaft:</p>
+    {{ include('page/content/_websites.html.twig') }}
+
+    <h2>Was Deine Website können sollte</h2>
+    <ul>
+        <li><strong>Auf dem Handy funktionieren</strong>: Viele Besucher kommen mobil. Telefonnummer, Öffnungszeiten und Anfahrt müssen sofort zu finden sein.</li>
+        <li><strong>In Ibbenbüren gefunden werden</strong>: mit Ort und Leistung im Text, strukturierten Daten und einem gepflegten Google-Unternehmensprofil.</li>
+        <li><strong>Schnell laden und sicher sein</strong>: mit SSL-Zertifikat, regelmäßigen Updates und Backups.</li>
+        <li><strong>Fragen beantworten</strong>: Was bietest Du an, für wen, wo und wie erreicht man Dich? Klare Antworten helfen Kunden, Google und KI-Suchen.</li>
+    </ul>
+
+    <h2>Was eine Website kostet</h2>
+    {{ include('page/content/_web_prices.html.twig') }}
+    <p>{{ 'app.web.vat'|trans }} Das Start-Paket und alle Einzelheiten stehen unter <a href="{{ path('app_service_packages') }}">Website-Pakete und Preise</a>.</p>
+
+    <h2>So läuft es ab</h2>
+    <ol>
+        <li><strong>Kennenlernen</strong>: Du rufst an oder schreibst mir. Wir sprechen darüber, was Du brauchst, gern bei Dir vor Ort.</li>
+        <li><strong>Angebot</strong>: Du bekommst einen klaren Preis, bevor ich anfange.</li>
+        <li><strong>Umsetzung</strong>: Du siehst früh einen Entwurf und sagst, was Dir gefällt und was nicht. Texte und Bilder besprechen wir gemeinsam.</li>
+        <li><strong>Start</strong>: Ich bringe die Website online und richte auf Wunsch Domain, E-Mail und Google-Eintrag ein.</li>
+        <li><strong>Betreuung</strong>: Änderungen schickst Du einfach per WhatsApp oder E-Mail.</li>
+    </ol>
+
+    <h2>Webdesigner für Ibbenbüren und Umgebung</h2>
+    <p>Ich arbeite von Ibbenbüren aus und betreue Kunden im Tecklenburger Land, etwa in Mettingen, Recke, Hörstel, Lotte und Tecklenburg, sowie in Rheine, Osnabrück und dem Münsterland. Du brauchst mehr als eine Website, zum Beispiel ein Kundenportal oder eine eigene Anwendung? Auch das entwickle ich, siehe <a href="{{ path('app_region_muensterland') }}">Softwareentwicklung in der Region</a>.</p>
+</div>

@@ -1,0 +1,35 @@
+<div class="page-content">
+    <h2>Was ich für Dich entwickle</h2>
+    <p>Ein paar typische Vorhaben. Deins ist nicht dabei? Frag mich trotzdem.</p>
+    <ul>
+        <li><strong>Web-Anwendungen und Portale</strong>: Kundenbereiche, Buchungen, Verwaltung und SaaS-Produkte mit Login und Rollen.</li>
+        <li><strong>Apps</strong>: Anwendungen für Handy und Tablet, als Web-App oder für den App-Store.</li>
+        <li><strong>Interne Werkzeuge</strong>: Auftrags-, Termin- und Kundenverwaltung statt Excel und Papier.</li>
+        <li><strong>Schnittstellen und Automatisierung</strong>: Systeme verbinden und wiederkehrende Aufgaben abnehmen, siehe <a href="{{ path('app_service_api') }}">API-Entwicklung</a>.</li>
+        <li><strong>KI-Lösungen</strong>: Assistenten mit Firmenwissen, Datenauslesen aus Dokumenten und Agenten, siehe <a href="{{ path('app_service_ai') }}">KI-Integration</a>.</li>
+        <li><strong>Bestehende Software</strong>: übernehmen, modernisieren und weiterentwickeln, siehe <a href="{{ path('app_service_maintenance') }}">Übernahme und Wartung</a>.</li>
+    </ul>
+
+    <h2>{{ 'app.dev.stack_title'|trans }}</h2>
+    <p>{{ 'app.dev.stack_text1'|trans }}</p>
+    <p>{{ 'app.dev.stack_text2'|trans }}</p>
+
+    <h2>{{ 'app.dev.quality_title'|trans }}</h2>
+    <ul>
+        {% for n in 1..8 %}
+            <li><strong>{{ ('app.dev.qa' ~ n ~ '_title')|trans }}</strong>: {{ ('app.dev.qa' ~ n ~ '_text')|trans }}</li>
+        {% endfor %}
+    </ul>
+
+    <h2>So arbeite ich</h2>
+    <ol>
+        <li><strong>Verstehen</strong>: Welches Problem soll gelöst werden, für wen, und woran merken wir, dass es klappt?</li>
+        <li><strong>Eingrenzen</strong>: Wir legen fest, was die erste Version können muss und was warten kann.</li>
+        <li><strong>Bauen</strong>: Ich entwickle in kurzen Etappen. Du siehst früh Ergebnisse auf einer Testumgebung.</li>
+        <li><strong>Starten</strong>: Die Software geht online, mit Backups und einem klaren Weg zurück.</li>
+        <li><strong>Verbessern</strong>: Rückmeldungen aus dem Alltag fließen in die nächsten Schritte ein.</li>
+    </ol>
+
+    <h2>Beispiele</h2>
+    <p>Mirwena bringt den Anamnesebogen von Therapiepraxen aufs Handy, mit verschlüsselten Gesundheitsdaten und rund 870 automatisierten Tests: <a href="{{ path('app_reference_mirwena') }}">Fallstudie Mirwena</a>. Für meine eigene Abrechnung habe ich ein <a href="{{ path('app_reference_freelancer') }}">Freelancer-CRM</a> gebaut. Beide laufen mit Symfony, meinem ältesten <a href="{{ path('app_service_symfony') }}">Fachgebiet</a>.</p>
+</div>
