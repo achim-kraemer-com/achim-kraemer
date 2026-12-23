@@ -9,9 +9,12 @@
     {{ encore_entry_link_tags('home') }}
 {% endblock %}
 
+{# Reihenfolge der Fragen; gilt für die sichtbare Liste und das FAQPage-Schema #}
+{% set faq_order = [11, 1, 2, 5, 12, 3, 4, 6, 7, 8, 9, 10] %}
+
 {% block structured_data %}
     {% set faq_entities = [] %}
-    {% for n in 1..10 %}
+    {% for n in faq_order %}
         {% set faq_entities = faq_entities|merge([{
             '@type': 'Question',
             'name': ('app.faq.q' ~ n)|trans,
@@ -128,7 +131,8 @@
                         5: [['app_service_upgrade', 'app.dev.upgrade'], ['app_service_maintenance', 'app.dev.maintenance']],
                         6: [],
                     } %}
-                    {% for n, links in dev_links %}
+                    {% for n in [6, 1, 2, 3, 4, 5] %}
+                        {% set links = dev_links[n] %}
                         <div class="offer">
                             <h3 class="offer__title">{{ ('app.dev.i' ~ n ~ '_title')|trans }}</h3>
                             <p class="offer__text">{{ ('app.dev.i' ~ n ~ '_text')|trans }}</p>
@@ -141,18 +145,45 @@
                     {% endfor %}
                 </div>
 
+                <div class="stack">
+                    <div>
+                        <h3 class="stack__title">{{ 'app.dev.stack_title'|trans }}</h3>
+                        <p class="stack__text">{{ 'app.dev.stack_text1'|trans }}</p>
+                        <p class="stack__text">{{ 'app.dev.stack_text2'|trans }}</p>
+                    </div>
+                    <dl class="stack__tools">
+                        <div>
+                            <dt>{{ 'app.dev.tools_label'|trans }}</dt>
+                            <dd>PHP 8 · Symfony 2–8 · Doctrine · MySQL / MariaDB · PostgreSQL · REST · GraphQL · Docker · CI/CD · OpenAI API</dd>
+                        </div>
+                        <div>
+                            <dt>{{ 'app.dev.stack_label'|trans }}</dt>
+                            <dd>TypeScript · Node.js · React · Vue · Python · {{ 'app.dev.stack_more'|trans }}</dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <div id="qualitaet" class="quality">
+                    <header class="quality__head">
+                        <h3 class="quality__title">{{ 'app.dev.quality_title'|trans }}</h3>
+                        <p class="quality__lead">{{ 'app.dev.quality_lead'|trans }}</p>
+                    </header>
+                    <dl class="quality__list">
+                        {% for n in 1..8 %}
+                            <div>
+                                <dt>{{ ('app.dev.qa' ~ n ~ '_title')|trans }}</dt>
+                                <dd>{{ ('app.dev.qa' ~ n ~ '_text')|trans }}</dd>
+                            </div>
+                        {% endfor %}
+                    </dl>
+                </div>
+
                 <div class="section__aside">
-                    <div>
-                        <p class="aside__label">{{ 'app.dev.tools_label'|trans }}</p>
-                        <p class="aside__text">PHP 8 · Symfony 2–8 · Doctrine · MySQL / MariaDB · PostgreSQL · REST · GraphQL · Docker · CI/CD · OpenAI API</p>
-                    </div>
-                    <div>
-                        <p class="aside__label">{{ 'app.dev.read_label'|trans }}</p>
-                        <p class="aside__links">
-                            <a href="{{ path('app_guide_agency') }}" class="arrow-link">{{ 'app.services.link_agency'|trans }}</a>
-                            <a href="{{ path('app_region_muensterland') }}" class="arrow-link">{{ 'app.services.link_region'|trans }}</a>
-                        </p>
-                    </div>
+                    <p class="aside__label">{{ 'app.dev.read_label'|trans }}</p>
+                    <p class="aside__links">
+                        <a href="{{ path('app_guide_agency') }}" class="arrow-link">{{ 'app.services.link_agency'|trans }}</a>
+                        <a href="{{ path('app_region_muensterland') }}" class="arrow-link">{{ 'app.services.link_region'|trans }}</a>
+                    </p>
                 </div>
 
                 <p class="section__cta"><a href="#contact" class="btn btn-dev">{{ 'app.dev.cta'|trans }}</a></p>
@@ -287,7 +318,7 @@
             <div class="wrap faq-wrap">
                 <h2 class="section__title reveal">{{ 'app.faq.title'|trans }}</h2>
                 <div class="faq-list">
-                    {% for n in 1..10 %}
+                    {% for n in faq_order %}
                         <details class="faq-item">
                             <summary class="faq-question">
                                 <span>{{ ('app.faq.q' ~ n)|trans }}</span>

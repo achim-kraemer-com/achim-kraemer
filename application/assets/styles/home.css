@@ -181,13 +181,40 @@
     margin-top: 2.5rem;
     padding-top: 2rem;
     border-top: 1px solid var(--line);
+}
+.aside__label { font-size: 0.9rem; color: var(--ink-3); margin-bottom: 0.4rem; }
+.aside__links { display: flex; flex-wrap: wrap; gap: 0.4rem 2rem; }
+
+/* Technik: Schwerpunkt und was darüber hinaus geht */
+.stack {
+    margin-top: 2rem;
+    padding: 2rem 1.75rem;
     display: grid;
     gap: 2rem;
+    background: var(--violet-soft);
+    border: 1px solid #dccff7;
+    border-radius: 20px;
 }
-@media (min-width: 860px) { .section__aside { grid-template-columns: 1.4fr 1fr; gap: 3rem; } }
-.aside__label { font-size: 0.9rem; color: var(--ink-3); margin-bottom: 0.4rem; }
-.aside__text { color: var(--ink-2); }
-.aside__links { display: flex; flex-direction: column; gap: 0.4rem; align-items: flex-start; }
+@media (min-width: 768px) { .stack { padding: 2.5rem; } }
+@media (min-width: 960px) { .stack { grid-template-columns: 1.35fr 1fr; gap: 3.5rem; padding: 3rem; } }
+.stack__title { font-size: clamp(1.6rem, 3vw, 2.1rem); text-wrap: balance; }
+.stack__text { margin-top: 1rem; color: var(--ink-2); }
+.stack__tools { display: grid; gap: 1.5rem; align-content: center; }
+.stack__tools dt { font-weight: 550; color: var(--violet-ink); margin-bottom: 0.35rem; }
+.stack__tools dd { color: var(--ink-2); }
+
+/* Qualitätsmerkmale: Überschrift links, Liste rechts */
+.quality { margin-top: 5rem; display: grid; gap: 2rem; scroll-margin-top: calc(var(--header-height) + 1.5rem); }
+@media (min-width: 1080px) {
+    .quality { grid-template-columns: 1fr 2.1fr; gap: 4rem; }
+    .quality__head { position: sticky; top: calc(var(--header-height) + 2rem); align-self: start; }
+}
+.quality__title { font-size: clamp(1.6rem, 3vw, 2.1rem); text-wrap: balance; }
+.quality__lead { margin-top: 1rem; color: var(--ink-2); max-width: 36rem; }
+.quality__list { display: grid; gap: 2rem 3rem; }
+@media (min-width: 640px) { .quality__list { grid-template-columns: 1fr 1fr; } }
+.quality__list dt { font-family: var(--font-display); font-size: 1.3rem; font-weight: 600; color: var(--ink); margin-bottom: 0.35rem; }
+.quality__list dd { color: var(--ink-2); }
 
 /* ------------------------------------------------------------------
    Referenzen
